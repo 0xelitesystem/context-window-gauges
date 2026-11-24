@@ -1,8 +1,8 @@
-# prompt-token-meter
+# context-window-gauges
 
 Visual context-window meter. Paste a prompt, see estimated token usage as gauges across major LLMs (Claude, GPT, Gemini, Llama, DeepSeek, Mistral). Browser only.
 
-**Live demo:** https://0xelitesystem.github.io/prompt-token-meter/
+**Live demo:** https://0xelitesystem.github.io/context-window-gauges/
 
 ## Use
 
@@ -66,8 +66,8 @@ All token estimation runs in your browser. The prompt you paste does not leave y
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/prompt-token-meter
-cd prompt-token-meter
+git clone https://github.com/0xelitesystem/context-window-gauges
+cd context-window-gauges
 ```
 
 Open `index.html` in a browser.
@@ -97,6 +97,6 @@ MIT.
 
 ## Related
 
-- [prompt-cost-calculator](https://github.com/0xelitesystem/prompt-cost-calculator) - cost estimation across models
-- [llm-pricing-data](https://github.com/0xelitesystem/llm-pricing-data) - structured data on model pricing
-- [agentic-workflow-patterns](https://github.com/0xelitesystem/agentic-workflow-patterns) - reset-the-context pattern
+- [prompt-cost-across-models](https://github.com/0xelitesystem/prompt-cost-across-models) - cost estimation across models
+- [llm-provider-price-json](https://github.com/0xelitesystem/llm-provider-price-json) - structured data on model pricing
+- [coding-agent-work-patterns](https://github.com/0xelitesystem/coding-agent-work-patterns) - reset-the-context pattern
